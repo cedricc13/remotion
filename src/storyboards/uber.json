@@ -1,0 +1,60 @@
+{
+  "title": "How Uber Works",
+  "theme": {
+    "primaryColor": "#111827",
+    "secondaryColor": "#FFFFFF",
+    "accentColor": "#00E5A8",
+    "backgroundColor": "#000000",
+    "gradientFrom": "#000000",
+    "gradientTo": "#000000",
+    "textColor": "#FFFFFF",
+    "mutedColor": "#A1A1AA",
+    "surfaceColor": "rgba(255, 255, 255, 0.08)",
+    "gridColor": "rgba(255, 255, 255, 0.10)",
+    "mode": "dark"
+  },
+  "scenes": [
+    {
+      "type": "localProblem",
+      "durationInFrames": 90,
+      "props": {
+        "message": "Need a ride?",
+        "subjectIcon": "YOU",
+        "inactiveIcons": ["CAR", "CAR", "CAR", "CAR"],
+        "environmentLabel": "City map"
+      }
+    },
+    {
+      "type": "tapToMatch",
+      "durationInFrames": 120,
+      "props": {
+        "message": "Tap. Uber finds a driver.",
+        "deviceLabel": "APP",
+        "tapLabel": "TAP",
+        "optionIcons": ["CAR", "CAR", "CAR", "CAR", "CAR"],
+        "selectedLabel": "GO"
+      }
+    },
+    {
+      "type": "liveRoute",
+      "durationInFrames": 150,
+      "props": {
+        "message": "Pickup → destination",
+        "startLabel": "Pickup",
+        "endLabel": "Destination",
+        "vehicleLabel": "CAR",
+        "checkpoints": ["Rider", "Driver", "Dropoff"]
+      }
+    },
+    {
+      "type": "cardResolution",
+      "durationInFrames": 150,
+      "props": {
+        "message": "Route. Payment. Rating.",
+        "cards": ["Route", "Payment", "Rating"],
+        "finalMessage": "Uber coordinates the trip.",
+        "brandLabel": "Uber"
+      }
+    }
+  ]
+}

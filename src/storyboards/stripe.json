@@ -1,0 +1,78 @@
+{
+  "title": "How Stripe Works",
+  "theme": {
+    "primaryColor": "#635BFF",
+    "secondaryColor": "#FFFFFF",
+    "accentColor": "#00D4FF",
+    "backgroundColor": "#F6F8FF",
+    "textColor": "#111827",
+    "mutedColor": "#536079",
+    "fontFamily": "Inter, Arial, sans-serif",
+    "mode": "light"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "durationInFrames": 130,
+      "props": {
+        "title": "How Stripe Works",
+        "subtitle": "A payments infrastructure layer that helps businesses accept, route, and reconcile money online.",
+        "icon": "S"
+      }
+    },
+    {
+      "type": "problem",
+      "durationInFrames": 145,
+      "props": {
+        "title": "Online payments are operationally complex",
+        "description": "Businesses need cards, wallets, fraud checks, settlement, receipts, and reporting.",
+        "icon": "$",
+        "highlightText": "The checkout button hides many financial systems."
+      }
+    },
+    {
+      "type": "process",
+      "durationInFrames": 165,
+      "props": {
+        "title": "A payment request travels through the stack",
+        "steps": ["Customer pays", "Stripe tokenizes", "Bank authorizes", "Funds settle", "Business reconciles"]
+      }
+    },
+    {
+      "type": "actors",
+      "durationInFrames": 150,
+      "props": {
+        "centerActor": "Stripe",
+        "leftActor": "Business",
+        "rightActor": "Financial networks",
+        "connectionLabels": ["API + dashboard", "authorization + settlement"]
+      }
+    },
+    {
+      "type": "loop",
+      "durationInFrames": 150,
+      "props": {
+        "title": "Payments create a recurring operating loop",
+        "nodes": ["Checkout", "Risk checks", "Authorization", "Settlement"],
+        "arrows": ["Capture", "Report", "Reconcile"]
+      }
+    },
+    {
+      "type": "value",
+      "durationInFrames": 145,
+      "props": {
+        "title": "The value is infrastructure without rebuilding infrastructure",
+        "items": ["Developer APIs", "Global payment methods", "Operational reporting"]
+      }
+    },
+    {
+      "type": "closing",
+      "durationInFrames": 120,
+      "props": {
+        "summary": "Stripe turns payments into programmable infrastructure.",
+        "takeaway": "The platform abstracts financial complexity behind APIs and workflows.",
+        "CTA": "Reusable scene library: infrastructure validated"
+      }
+    }
+  ]
+}

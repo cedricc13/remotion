@@ -1,0 +1,78 @@
+{
+  "title": "How MCP Servers Work",
+  "theme": {
+    "primaryColor": "#14B8A6",
+    "secondaryColor": "#0F172A",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#020617",
+    "textColor": "#F8FAFC",
+    "mutedColor": "#B6C2D2",
+    "fontFamily": "Inter, Arial, sans-serif",
+    "mode": "dark"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "durationInFrames": 130,
+      "props": {
+        "title": "How MCP Servers Work",
+        "subtitle": "Model Context Protocol servers expose tools and context that AI apps can use safely.",
+        "icon": "MCP"
+      }
+    },
+    {
+      "type": "problem",
+      "durationInFrames": 145,
+      "props": {
+        "title": "AI apps need access without bespoke integrations",
+        "description": "Each data source or action system can otherwise require a custom bridge.",
+        "icon": "{}",
+        "highlightText": "The challenge is standardizing how models discover and call capabilities."
+      }
+    },
+    {
+      "type": "actors",
+      "durationInFrames": 150,
+      "props": {
+        "centerActor": "MCP server",
+        "leftActor": "AI client",
+        "rightActor": "Tools + resources",
+        "connectionLabels": ["requests capabilities", "executes actions"]
+      }
+    },
+    {
+      "type": "process",
+      "durationInFrames": 165,
+      "props": {
+        "title": "A client uses MCP through a consistent lifecycle",
+        "steps": ["Connect", "List tools", "Send request", "Receive result", "Update context"]
+      }
+    },
+    {
+      "type": "loop",
+      "durationInFrames": 150,
+      "props": {
+        "title": "Context and actions form a feedback loop",
+        "nodes": ["Client", "Server", "Tool call", "Result"],
+        "arrows": ["Discover", "Invoke", "Return"]
+      }
+    },
+    {
+      "type": "value",
+      "durationInFrames": 145,
+      "props": {
+        "title": "The value is a shared protocol surface",
+        "items": ["Reusable connectors", "Clear tool schemas", "Controlled access"]
+      }
+    },
+    {
+      "type": "closing",
+      "durationInFrames": 120,
+      "props": {
+        "summary": "MCP servers make external capabilities available through a standard interface.",
+        "takeaway": "AI clients can discover tools, call them, and fold results back into context.",
+        "CTA": "Reusable scene library: protocol explainer validated"
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "title": "How SAP MRP Works",
+  "theme": {
+    "primaryColor": "#0F6CBD",
+    "secondaryColor": "#FFFFFF",
+    "accentColor": "#F59E0B",
+    "backgroundColor": "#F3F8FC",
+    "textColor": "#0B1F33",
+    "mutedColor": "#4B6075",
+    "fontFamily": "Inter, Arial, sans-serif",
+    "mode": "light"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "durationInFrames": 130,
+      "props": {
+        "title": "How SAP MRP Works",
+        "subtitle": "Material Requirements Planning calculates what to buy or make, and when to do it.",
+        "icon": "M"
+      }
+    },
+    {
+      "type": "problem",
+      "durationInFrames": 145,
+      "props": {
+        "title": "Manufacturing plans depend on many moving parts",
+        "description": "Demand, inventory, lead times, bills of material, and capacity must stay synchronized.",
+        "icon": "#",
+        "highlightText": "A missing component can delay an entire production plan."
+      }
+    },
+    {
+      "type": "process",
+      "durationInFrames": 165,
+      "props": {
+        "title": "MRP converts demand into supply actions",
+        "steps": ["Read demand", "Check stock", "Explode BOM", "Net requirements", "Create proposals"]
+      }
+    },
+    {
+      "type": "actors",
+      "durationInFrames": 150,
+      "props": {
+        "centerActor": "SAP MRP",
+        "leftActor": "Planning team",
+        "rightActor": "Suppliers + production",
+        "connectionLabels": ["forecast + orders", "purchase + production proposals"]
+      }
+    },
+    {
+      "type": "loop",
+      "durationInFrames": 150,
+      "props": {
+        "title": "Planning repeats as conditions change",
+        "nodes": ["Demand", "Inventory", "Procurement", "Production"],
+        "arrows": ["Update plan", "Confirm supply", "Monitor exceptions"]
+      }
+    },
+    {
+      "type": "kpi",
+      "durationInFrames": 135,
+      "props": {
+        "label": "Planning goal",
+        "value": "Right item",
+        "description": "MRP aims to make the right quantity available at the right time."
+      }
+    },
+    {
+      "type": "closing",
+      "durationInFrames": 120,
+      "props": {
+        "summary": "SAP MRP translates demand into executable supply plans.",
+        "takeaway": "The engine helps planners avoid shortages, excess stock, and missed production dates.",
+        "CTA": "Reusable scene library: enterprise workflow validated"
+      }
+    }
+  ]
+}

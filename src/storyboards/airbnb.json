@@ -1,0 +1,80 @@
+{
+  "title": "How Airbnb Works",
+  "theme": {
+    "primaryColor": "#FF385C",
+    "secondaryColor": "#FFFFFF",
+    "accentColor": "#00A699",
+    "backgroundColor": "#FFF7F8",
+    "textColor": "#1F2937",
+    "mutedColor": "#5B6472",
+    "fontFamily": "Inter, Arial, sans-serif",
+    "mode": "light"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "durationInFrames": 130,
+      "props": {
+        "title": "How Airbnb Works",
+        "subtitle": "A trusted marketplace that connects guests with hosts and manages booking confidence.",
+        "icon": "A"
+      }
+    },
+    {
+      "type": "problem",
+      "durationInFrames": 145,
+      "props": {
+        "title": "Short stays used to be hard to coordinate",
+        "description": "Guests needed flexible places to stay, while hosts needed a safe way to offer unused space.",
+        "icon": "?",
+        "highlightText": "Trust, availability, and payment all had to line up."
+      }
+    },
+    {
+      "type": "actors",
+      "durationInFrames": 150,
+      "props": {
+        "centerActor": "Airbnb platform",
+        "leftActor": "Guest",
+        "rightActor": "Host",
+        "connectionLabels": ["search + booking", "listing + calendar"]
+      }
+    },
+    {
+      "type": "process",
+      "durationInFrames": 165,
+      "props": {
+        "title": "A booking moves through predictable steps",
+        "steps": ["Search stays", "Review listing", "Book dates", "Confirm host", "Complete stay"]
+      }
+    },
+    {
+      "type": "comparison",
+      "durationInFrames": 150,
+      "props": {
+        "beforeTitle": "Before",
+        "beforeDescription": "Guests relied on hotels, classifieds, or manual coordination.",
+        "afterTitle": "After",
+        "afterDescription": "Guests compare verified listings and hosts manage demand in one system."
+      }
+    },
+    {
+      "type": "kpi",
+      "durationInFrames": 135,
+      "props": {
+        "label": "Key metric",
+        "value": "Trust",
+        "description": "Reviews, profiles, policies, and payments make a stranger-to-stranger transaction feel manageable."
+      }
+    },
+    {
+      "type": "closing",
+      "durationInFrames": 120,
+      "props": {
+        "summary": "Airbnb packages trust around temporary space.",
+        "takeaway": "The platform coordinates discovery, booking, payments, and reputation.",
+        "CTA": "Reusable scene library: trust marketplace validated"
+      }
+    }
+  ]
+}

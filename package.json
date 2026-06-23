@@ -1,0 +1,21 @@
+{
+  "name": "remotion-explanatory-video-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.tsx",
+    "render:uber": "remotion render src/index.tsx Uber out/uber.mp4",
+    "render:uber:v3": "remotion render src/index.tsx Uber out/uber_v3.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.306",
+    "remotion": "^4.0.306"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.4"
+  }
+}
